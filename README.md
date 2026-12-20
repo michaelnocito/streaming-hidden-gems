@@ -72,7 +72,7 @@ accumulate (see [Validation](#validation)).*
 > final query; it's the process: *counting* before trusting, *catching* a
 > truncated import with a row-count check, *calibrating* every threshold from
 > the data, and *validating* the output against reality before believing it.
-> That loop is most of the actual job of a data analyst, and it's documented
+> That loop is most of the actual job of working with data, and it's documented
 > here step by step.
 
 ### The analysis pipeline at a glance
@@ -301,7 +301,7 @@ using the steps above.
 ## Roadmap: Visualizing These Findings
 
 This repo is the **methodology home base**. The findings are being rendered in
-the tools analysts are actually hired to use:
+the tools data teams are actually hired to use:
 
 - [x] **[Browsable list + live voting](https://michaelnocito.github.io/streaming-hidden-gems-list/)** —
   a public front-end for the 581 gems: dense sortable table, column filters
@@ -313,7 +313,7 @@ the tools analysts are actually hired to use:
   made, and which genres over-produce them. *(next)*
 - [ ] **Excel dashboard** — the SQL → spreadsheet handoff: gems by decade,
   gems by genre, a rating-vs-votes scatter of the hidden band, and a top-10
-  table, charted in the tool analysts touch most.
+  table, charted in the tool data teams touch most.
 - [ ] **TV series expansion** — a separate gem definition for episodic ratings.
 
 Each version links back here for the "how it was built" story.
@@ -322,12 +322,12 @@ Each version links back here for the "how it was built" story.
 
 ## About
 
-Built by **Michael Nocito**, implementation analyst. This project is part of a broader
-set of analyst learning tools and portfolio work:
+Built by **Michael Nocito**, Implementation Analyst. This project is part of a broader
+set of data learning tools and portfolio work:
 
 - 🎮 **[Steam Hidden Gems](https://github.com/michaelnocito/steam-hidden-gems)** —
   the companion analysis that started the hidden-gems series.
-- 🧰 **[Analyst Prep Kit](https://michaelnocito.github.io/analyst-prep-kit/)** — hands-on
+- 🧰 **[Skill by Skill](https://michaelnocito.github.io/analyst-prep-kit/)** — hands-on
   Excel, SQL, Python, Power BI, and Tableau practice kits.
 - 🌐 **[michaelnocito.github.io](https://michaelnocito.github.io)** — portfolio & more projects.
 

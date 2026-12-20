@@ -43,7 +43,7 @@ The gap between your prediction and the result is where the learning is.
 8. **The missing-data census.** This dataset marks missing values with
    `\N`. Count how many gems have `genres = '\N'` or
    `runtimeMinutes = '\N'`. Knowing how much of your result rests on
-   incomplete rows is a real analyst habit, and here it takes one query.
+   incomplete rows is a real data habit, and here it takes one query.
 9. **The devotion angle.** Among HIGH-vote movies (the ones the gem query
    excludes), find the lowest-rated. That's the inverse question — famous
    but unloved — and it reuses every skill the gem query taught, just
@@ -54,5 +54,5 @@ The gap between your prediction and the result is where the learning is.
 The real graduation exercise: pick a question this README never asked,
 write the query yourself, and add your finding to your own fork's README
 with one sentence on why the threshold you picked is defensible. That last
-sentence — defending a number — is the analyst skill everything here has
+sentence — defending a number — is the data skill everything here has
 been building toward.
